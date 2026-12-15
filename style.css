@@ -9,7 +9,7 @@
   --gold: #d7a64b;
   --line: #e8e3d6;
   --accent-ink: #183c32;
-  font-family: Verdana, Geneva, sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: var(--ink);
   background: var(--cream);
   font-synthesis: none;
@@ -35,7 +35,7 @@ body {
   min-width: 320px;
   background: var(--cream);
   color: var(--ink);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -192,7 +192,7 @@ html[data-theme="night"] .scene-shade {
 h1, h2, h3, p { margin-top: 0; }
 
 h1, h2, h3, .sunday-copy h3 {
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-family: "Playfair Display", Georgia, serif;
   text-wrap: balance;
 }
 
@@ -210,7 +210,7 @@ h1 span { color: #e9c579; }
   max-width: 400px;
   margin-bottom: 30px;
   color: #d6dfd1;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.7;
 }
 
@@ -374,8 +374,8 @@ h1 span { color: #e9c579; }
 .card-heading h3 {
   margin: 0;
   color: var(--accent-ink);
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  font-size: 30px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 31px;
   line-height: 1.15;
 }
 
@@ -394,7 +394,7 @@ h1 span { color: #e9c579; }
   gap: 15px;
   padding: 9px 0;
   border-bottom: 1px dotted #dedaca;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.45;
 }
 
@@ -540,7 +540,7 @@ html[data-theme="night"] .card-kicker { color: #bdc7ba; }
   .hero-bottom { right: 20px; left: 20px; font-size: 8px; }
   .section-heading h2 { font-size: 39px; }
   .menu-card, .food-card { padding: 23px 20px; }
-  .menu-list li { font-size: 15px; }
+  .menu-list li { font-size: 17px; }
   .sunday-card { grid-template-columns: 1fr; gap: 18px; padding: 27px 22px; }
   .sunday-copy h3 { font-size: 29px; }
   .sunday-stamp { width: 68px; height: 68px; font-size: 8px; }

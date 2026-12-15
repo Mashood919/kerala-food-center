@@ -89,8 +89,8 @@ html[data-theme="night"] .catalog-heading .eyebrow { color: #bbd5a9; }
 .catalog-heading h2 {
   margin: 0;
   color: var(--ink);
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  font-size: 36px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 38px;
   line-height: 1.15;
 }
 
@@ -110,8 +110,8 @@ html[data-theme="night"] .order-category { background: rgb(255 255 255 / 3%); }
 .order-category-title {
   margin: 0 0 14px;
   color: var(--accent-ink);
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  font-size: 24px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 26px;
   line-height: 1.15;
 }
 
@@ -189,7 +189,7 @@ html[data-theme="night"] .category-note { color: #f0cf83; }
 
 .order-product:last-child { border-bottom: 0; }
 .product-description { min-width: 0; }
-.product-description h4 { margin: 0 0 3px; color: var(--ink); font-size: 15px; font-weight: 700; line-height: 1.4; }
+.product-description h4 { margin: 0 0 3px; color: var(--ink); font-size: 16px; font-weight: 700; line-height: 1.4; }
 .product-price { margin: 0; color: var(--accent-ink); font-size: 13px; font-weight: 700; }
 .seasonal-price { color: #946c2a; font-size: 12px; font-weight: 500; }
 html[data-theme="night"] .seasonal-price { color: #f0cf83; }
@@ -234,8 +234,8 @@ html[data-theme="night"] .bill-kicker { color: #f0cf83; }
 .bill-header h2 {
   margin: 0;
   color: var(--accent-ink);
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  font-size: 25px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 27px;
 }
 
 .bill-date { margin: 6px 0 13px; color: var(--muted); font-size: 12px; }
@@ -315,12 +315,12 @@ html[data-theme="night"] .seasonal-note { color: #f0cf83; }
   border-top: 1px dashed var(--line);
 }
 
-.order-confirm h3 { margin: 0 0 6px; color: var(--accent-ink); font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif; font-size: 20px; }
+.order-confirm h3 { margin: 0 0 6px; color: var(--accent-ink); font-family: "Playfair Display", Georgia, serif; font-size: 22px; }
 .order-confirm > p:not(.booking-status):not(.opening-hours) { margin: 0 0 10px; color: var(--muted); font-size: 13px; line-height: 1.6; }
 .order-confirm .call-button { color: var(--accent-ink); font-size: 14px; }
 .order-confirm .booking-status { margin-top: 12px; color: var(--ink); font-size: 13px; line-height: 1.5; }
 .order-confirm .opening-hours { margin-top: 5px; color: var(--muted); font-size: 12px; }
-.bill-footer { margin: 18px 0 0; color: var(--muted); font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif; font-size: 14px; font-style: italic; text-align: center; }
+.bill-footer { margin: 18px 0 0; color: var(--muted); font-family: "Playfair Display", Georgia, serif; font-size: 15px; font-style: italic; text-align: center; }
 
 .order-footer { position: relative; }
 
