@@ -48,7 +48,7 @@ html[data-theme="night"] .order-shade { background: linear-gradient(90deg, rgb(5
 
 .order-title .eyebrow { margin-bottom: 8px; }
 .order-title h1 { margin-bottom: 9px; font-size: clamp(36px, 5vw, 52px); }
-.order-title > p:last-child { margin: 0; color: #e0e7dc; font-size: 14px; line-height: 1.6; }
+.order-title > p:last-child { margin: 0; color: #e0e7dc; font-size: 15px; line-height: 1.65; }
 
 .order-layout {
   display: grid;
@@ -90,7 +90,8 @@ html[data-theme="night"] .catalog-heading .eyebrow { color: #bbd5a9; }
   margin: 0;
   color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 32px;
+  font-size: 34px;
+  line-height: 1.15;
 }
 
 .currency-note { color: var(--muted); font-size: 11px; }
@@ -110,7 +111,8 @@ html[data-theme="night"] .order-category { background: rgb(255 255 255 / 3%); }
   margin: 0 0 14px;
   color: var(--accent-ink);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 20px;
+  font-size: 22px;
+  line-height: 1.15;
 }
 
 .category-note { margin: -9px 0 11px; color: #8d6a30; font-size: 11px; }
@@ -187,8 +189,8 @@ html[data-theme="night"] .category-note { color: #f0cf83; }
 
 .order-product:last-child { border-bottom: 0; }
 .product-description { min-width: 0; }
-.product-description h4 { margin: 0 0 3px; color: var(--ink); font-size: 12px; font-weight: 600; line-height: 1.35; }
-.product-price { margin: 0; color: var(--accent-ink); font-size: 11px; font-weight: 700; }
+.product-description h4 { margin: 0 0 3px; color: var(--ink); font-size: 14px; font-weight: 700; line-height: 1.35; }
+.product-price { margin: 0; color: var(--accent-ink); font-size: 12px; font-weight: 700; }
 .seasonal-price { color: #946c2a; font-size: 10px; font-weight: 500; }
 html[data-theme="night"] .seasonal-price { color: #f0cf83; }
 

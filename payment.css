@@ -48,7 +48,7 @@ html[data-theme="night"] .payment-shade { background: linear-gradient(90deg, rgb
 
 .payment-title .eyebrow { margin-bottom: 8px; }
 .payment-title h1 { margin-bottom: 10px; font-size: clamp(36px, 5vw, 54px); }
-.payment-title > p:last-child { margin: 0; color: #e0e7dc; font-size: 14px; line-height: 1.6; }
+.payment-title > p:last-child { margin: 0; color: #e0e7dc; font-size: 15px; line-height: 1.65; }
 
 .payment-main {
   display: grid;
@@ -80,7 +80,8 @@ html[data-theme="night"] .qr-heading .eyebrow { color: #bbd5a9; }
   margin: 0 0 14px;
   color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 27px;
+  font-size: 29px;
+  line-height: 1.15;
 }
 
 .payment-number {
@@ -98,8 +99,8 @@ html[data-theme="night"] .qr-heading .eyebrow { color: #bbd5a9; }
   border-radius: 12px;
   color: var(--ink);
   background: rgb(230 196 123 / 15%);
-  font-size: 13px;
-  line-height: 1.65;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .whatsapp-notice strong { display: block; margin-bottom: 4px; color: #856128; }
@@ -129,13 +130,13 @@ html[data-theme="night"] .whatsapp-notice strong { color: #f0cf83; }
 .payment-tip {
   margin: 23px 0 0;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.65;
+  font-size: 13px;
+  line-height: 1.7;
 }
 
 .qr-panel { padding: 28px; }
 .qr-heading h2 { margin-bottom: 6px; }
-.qr-heading > p:last-child { margin-bottom: 19px; color: var(--muted); font-size: 13px; }
+.qr-heading > p:last-child { margin-bottom: 19px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 
 .upi-image {
   display: block;
