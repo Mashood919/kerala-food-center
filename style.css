@@ -398,6 +398,14 @@ h1 span { color: #e9c579; }
   line-height: 1.45;
 }
 
+.food-card .menu-list li > span:first-child {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.food-card .menu-list .price { font-size: 20px; }
+
 .menu-list li:hover > span:first-child { color: #53744d; }
 
 .menu-list li:last-child { border-bottom: 0; }
@@ -541,6 +549,8 @@ html[data-theme="night"] .card-kicker { color: #bdc7ba; }
   .section-heading h2 { font-size: 39px; }
   .menu-card, .food-card { padding: 23px 20px; }
   .menu-list li { font-size: 17px; }
+  .food-card .menu-list li > span:first-child { font-size: 20px; }
+  .food-card .menu-list .price { font-size: 18px; }
   .sunday-card { grid-template-columns: 1fr; gap: 18px; padding: 27px 22px; }
   .sunday-copy h3 { font-size: 29px; }
   .sunday-stamp { width: 68px; height: 68px; font-size: 8px; }
