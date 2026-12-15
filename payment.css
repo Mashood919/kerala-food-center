@@ -79,8 +79,8 @@ html[data-theme="night"] .qr-heading .eyebrow { color: #bbd5a9; }
 .payment-details h2, .qr-heading h2 {
   margin: 0 0 14px;
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 29px;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 31px;
   line-height: 1.15;
 }
 
@@ -149,7 +149,7 @@ html[data-theme="night"] .whatsapp-notice strong { color: #f0cf83; }
   box-shadow: 0 8px 24px rgb(27 37 31 / 12%);
 }
 
-.qr-caution { margin: 14px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; text-align: center; }
+.qr-caution { margin: 14px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; text-align: center; }
 .payment-footer { position: relative; }
 .footer-payment-link { color: #e9c579; text-underline-offset: 3px; }
 

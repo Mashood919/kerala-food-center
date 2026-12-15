@@ -89,12 +89,12 @@ html[data-theme="night"] .catalog-heading .eyebrow { color: #bbd5a9; }
 .catalog-heading h2 {
   margin: 0;
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 34px;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 36px;
   line-height: 1.15;
 }
 
-.currency-note { color: var(--muted); font-size: 11px; }
+.currency-note { color: var(--muted); font-size: 12px; }
 .order-category-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 
 .order-category {
@@ -110,12 +110,12 @@ html[data-theme="night"] .order-category { background: rgb(255 255 255 / 3%); }
 .order-category-title {
   margin: 0 0 14px;
   color: var(--accent-ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 22px;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 24px;
   line-height: 1.15;
 }
 
-.category-note { margin: -9px 0 11px; color: #8d6a30; font-size: 11px; }
+.category-note { margin: -9px 0 11px; color: #8d6a30; font-size: 12px; }
 html[data-theme="night"] .category-note { color: #f0cf83; }
 
 .order-product-list { display: grid; }
@@ -167,8 +167,8 @@ html[data-theme="night"] .category-note { color: #f0cf83; }
   background: rgb(255 255 255 / 5%);
 }
 
-.sunday-order-category .product-description h4 { color: #fffdf5; font-size: 13px; }
-.sunday-order-category .product-price { color: #f2d58f; font-size: 12px; }
+.sunday-order-category .product-description h4 { color: #fffdf5; font-size: 15px; }
+.sunday-order-category .product-price { color: #f2d58f; font-size: 14px; }
 .sunday-order-category .add-item {
   border-color: #e8c87e;
   color: #173c32;
@@ -189,9 +189,9 @@ html[data-theme="night"] .category-note { color: #f0cf83; }
 
 .order-product:last-child { border-bottom: 0; }
 .product-description { min-width: 0; }
-.product-description h4 { margin: 0 0 3px; color: var(--ink); font-size: 14px; font-weight: 700; line-height: 1.35; }
-.product-price { margin: 0; color: var(--accent-ink); font-size: 12px; font-weight: 700; }
-.seasonal-price { color: #946c2a; font-size: 10px; font-weight: 500; }
+.product-description h4 { margin: 0 0 3px; color: var(--ink); font-size: 15px; font-weight: 700; line-height: 1.4; }
+.product-price { margin: 0; color: var(--accent-ink); font-size: 13px; font-weight: 700; }
+.seasonal-price { color: #946c2a; font-size: 12px; font-weight: 500; }
 html[data-theme="night"] .seasonal-price { color: #f0cf83; }
 
 .add-item {
@@ -203,7 +203,7 @@ html[data-theme="night"] .seasonal-price { color: #f0cf83; }
   color: var(--accent-ink);
   background: rgb(119 151 107 / 11%);
   font: inherit;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   cursor: pointer;
   transition: background-color .2s, transform .2s;
@@ -234,15 +234,15 @@ html[data-theme="night"] .bill-kicker { color: #f0cf83; }
 .bill-header h2 {
   margin: 0;
   color: var(--accent-ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 23px;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 25px;
 }
 
-.bill-date { margin: 6px 0 13px; color: var(--muted); font-size: 10px; }
+.bill-date { margin: 6px 0 13px; color: var(--muted); font-size: 12px; }
 .bill-rule { height: 1px; border-top: 1px dashed var(--line); }
-.bill-column-head { display: flex; justify-content: space-between; padding: 12px 0 8px; color: var(--muted); font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.bill-column-head { display: flex; justify-content: space-between; padding: 12px 0 8px; color: var(--muted); font-size: 12px; font-weight: 700; text-transform: uppercase; }
 .bill-lines { display: grid; }
-.empty-bill { margin: 0; padding: 17px 0; color: var(--muted); font-size: 12px; line-height: 1.6; text-align: center; }
+.empty-bill { margin: 0; padding: 17px 0; color: var(--muted); font-size: 14px; line-height: 1.6; text-align: center; }
 
 .bill-line {
   display: flex;
@@ -254,8 +254,8 @@ html[data-theme="night"] .bill-kicker { color: #f0cf83; }
 }
 
 .bill-line-details { display: grid; gap: 4px; min-width: 0; }
-.bill-line-details strong { color: var(--ink); font-size: 12px; }
-.bill-line-details small { color: var(--muted); font-size: 10px; line-height: 1.4; }
+.bill-line-details strong { color: var(--ink); font-size: 14px; }
+.bill-line-details small { color: var(--muted); font-size: 12px; line-height: 1.4; }
 .quantity-controls { display: flex; flex: 0 0 auto; align-items: center; gap: 7px; }
 
 .quantity-button {
@@ -272,7 +272,7 @@ html[data-theme="night"] .bill-kicker { color: #f0cf83; }
   cursor: pointer;
 }
 
-.quantity-value { min-width: 14px; color: var(--ink); font-size: 12px; font-weight: 700; text-align: center; }
+.quantity-value { min-width: 14px; color: var(--ink); font-size: 14px; font-weight: 700; text-align: center; }
 
 .bill-total {
   display: flex;
@@ -282,9 +282,9 @@ html[data-theme="night"] .bill-kicker { color: #f0cf83; }
   padding: 15px 0 5px;
 }
 
-.bill-total span { color: var(--ink); font-size: 12px; font-weight: 700; }
+.bill-total span { color: var(--ink); font-size: 14px; font-weight: 700; }
 .bill-total strong { color: var(--accent-ink); font-size: 22px; }
-.seasonal-note, .estimate-note, .whatsapp-hint { color: var(--muted); font-size: 10px; line-height: 1.55; }
+.seasonal-note, .estimate-note, .whatsapp-hint { color: var(--muted); font-size: 12px; line-height: 1.6; }
 .seasonal-note { margin: 6px 0; color: #8d6a30; }
 html[data-theme="night"] .seasonal-note { color: #f0cf83; }
 .estimate-note { margin: 5px 0 14px; }
@@ -299,7 +299,7 @@ html[data-theme="night"] .seasonal-note { color: #f0cf83; }
   color: #fff;
   background: #197c52;
   box-shadow: 0 8px 20px rgb(25 124 82 / 18%);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
@@ -315,12 +315,12 @@ html[data-theme="night"] .seasonal-note { color: #f0cf83; }
   border-top: 1px dashed var(--line);
 }
 
-.order-confirm h3 { margin: 0 0 6px; color: var(--accent-ink); font-family: Georgia, "Times New Roman", serif; font-size: 18px; }
-.order-confirm > p:not(.booking-status):not(.opening-hours) { margin: 0 0 10px; color: var(--muted); font-size: 11px; line-height: 1.55; }
-.order-confirm .call-button { color: var(--accent-ink); font-size: 12px; }
-.order-confirm .booking-status { margin-top: 12px; color: var(--ink); font-size: 11px; line-height: 1.45; }
-.order-confirm .opening-hours { margin-top: 5px; color: var(--muted); font-size: 10px; }
-.bill-footer { margin: 18px 0 0; color: var(--muted); font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-style: italic; text-align: center; }
+.order-confirm h3 { margin: 0 0 6px; color: var(--accent-ink); font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif; font-size: 20px; }
+.order-confirm > p:not(.booking-status):not(.opening-hours) { margin: 0 0 10px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.order-confirm .call-button { color: var(--accent-ink); font-size: 14px; }
+.order-confirm .booking-status { margin-top: 12px; color: var(--ink); font-size: 13px; line-height: 1.5; }
+.order-confirm .opening-hours { margin-top: 5px; color: var(--muted); font-size: 12px; }
+.bill-footer { margin: 18px 0 0; color: var(--muted); font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif; font-size: 14px; font-style: italic; text-align: center; }
 
 .order-footer { position: relative; }
 
