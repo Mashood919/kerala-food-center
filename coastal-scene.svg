@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 650" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6aa8bb"/>
+      <stop offset=".58" stop-color="#afd1c9"/>
+      <stop offset="1" stop-color="#f0d7a2"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#438e94"/>
+      <stop offset="1" stop-color="#164d61"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66876a"/>
+      <stop offset="1" stop-color="#2c5a48"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8cf91"/>
+      <stop offset="1" stop-color="#c1a66e"/>
+    </linearGradient>
+    <radialGradient id="sun-glow">
+      <stop offset="0" stop-color="#fff5c8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f6d990" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sun { animation: sun-glow 5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .palm-fronds { animation: palm-sway 5s ease-in-out infinite alternate; transform-box: view-box; transform-origin: 1370px 170px; }
+    .bird-a { animation: bird-flight 22s linear -6s infinite; }
+    .bird-b { animation: bird-flight 27s linear -18s infinite; }
+    .bird-c { animation: bird-flight 31s linear -11s infinite; }
+    .wave-back { animation: wave-shift 13s ease-in-out infinite alternate; }
+    .wave-front { animation: wave-shift 9s ease-in-out -4s infinite alternate-reverse; }
+    .fish-leap { animation: fish-leap 3.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .fishing-line { animation: line-tug 3.8s ease-in-out infinite; }
+    @keyframes sun-glow { from { opacity: .78; } to { opacity: 1; } }
+    @keyframes palm-sway { from { transform: rotate(-1.5deg); } to { transform: rotate(1.5deg); } }
+    @keyframes bird-flight { from { transform: translateX(-190px); } to { transform: translateX(1760px); } }
+    @keyframes wave-shift { from { transform: translateX(-24px); } to { transform: translateX(24px); } }
+    @keyframes fish-leap { 0%, 62%, 100% { transform: translateY(7px) rotate(0deg); } 75% { transform: translateY(-30px) rotate(-12deg); } 86% { transform: translateY(0) rotate(8deg); } }
+    @keyframes line-tug { 0%, 60%, 100% { d: path("M1002 536 Q1045 563 1078 598"); } 75%, 86% { d: path("M1002 536 Q1050 532 1082 562"); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
+
+  <g transform="scale(1 .72)">
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle class="sun" cx="1235" cy="176" r="155" fill="url(#sun-glow)"/>
+  <circle cx="1235" cy="176" r="67" fill="#f3d48b"/>
+  <path d="M170 195q35-33 70 0m18 4q27-26 54 0m350-62q28-28 56 0m22 3q22-21 44 0" fill="none" stroke="#fff9e9" stroke-linecap="round" stroke-width="7" opacity=".75"/>
+
+  <path d="M0 448Q156 354 308 403t296-1q147-96 289 6t285-12q170-107 422 18v125H0z" fill="#55775f"/>
+  <path d="M0 470q174-75 304-23t258-5q174-87 329 10t299-17q205-94 410 15v104H0z" fill="url(#hills)"/>
+  <path d="M0 522q182-31 361 5t344-7q183-50 355 12t318-2q130-37 222-15v62H0z" fill="#688968" opacity=".78"/>
+
+  <path d="M0 531Q210 511 418 535t390-4q204-38 401 4t391-7v372H0z" fill="url(#water)"/>
+  <path d="M1170 495q122 10 195 64 67 49 235 44v297H980q97-41 157-121 74-99 33-284z" fill="url(#sand)"/>
+  <path d="M0 548q119-22 237 0t237 0 237 0 237 0 237 0" fill="none" stroke="#c3e1d3" stroke-width="5" opacity=".72"/>
+
+  <g fill="none" stroke="#bce0d4" stroke-linecap="round" opacity=".47">
+    <path class="wave-back" d="M-50 610q90-22 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0" stroke-width="5"/>
+    <path class="wave-front" d="M-80 683q76-18 152 0t152 0 152 0 152 0 152 0 152 0 152 0 152 0 152 0 152 0 152 0" stroke-width="4"/>
+    <path class="wave-back" d="M-40 774q90-18 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0" stroke-width="3"/>
+    <path class="wave-front" d="M-90 838q80-15 160 0t160 0 160 0 160 0 160 0 160 0 160 0 160 0 160 0 160 0" stroke-width="3"/>
+  </g>
+
+  <g class="palm-fronds">
+    <path d="M1370 667Q1408 400 1370 170" fill="none" stroke="#72543b" stroke-width="28" stroke-linecap="round"/>
+    <path d="M1372 176q-178-125-266-84 112 4 251 98-179-80-234-29 110-18 237 42-170-27-203 36 96-45 217-17-130 20-158 92 90-68 166-83-60 85-54 143 49-93 54-147 47 77 101 86-47-70-93-96 116 23 169-10-99 4-179-31 112-12 168-61-111 40-197 30 88-56 103-117-61 71-145 103 39-77 31-125-19 64-70 106" fill="#315e46" stroke="#234a3b" stroke-linejoin="round" stroke-width="7"/>
+    <path d="M1371 179q-108 4-191-56m194 72q-93-30-161-28m158 58q-80-22-143 6m143-30q95-4 155-63m-151 95q85-14 145 22m-151-8q65 28 106 88m-116-107q-10 87 5 132" fill="none" stroke="#91a96d" stroke-linecap="round" stroke-width="5" opacity=".8"/>
+    <circle cx="1372" cy="175" r="19" fill="#6d5035"/>
+  </g>
+  <path d="M1195 579q25-108 86-149" fill="none" stroke="#72543b" stroke-width="13" stroke-linecap="round"/>
+  <path d="M1280 430q-78-63-116-50 54 4 109 57-78-39-105-12 49-11 110 26-67 2-81 34 48-27 90-21" fill="#426d4c" stroke="#2f5941" stroke-width="4"/>
+
+  <g class="bird-a" fill="none" stroke="#233f40" stroke-linecap="round" stroke-width="5">
+    <path d="M240 244q22-24 44 0 22-24 44 0"/>
+    <path d="M337 300q15-18 30 0 15-18 30 0"/>
+  </g>
+  <g class="bird-b" fill="none" stroke="#233f40" stroke-linecap="round" stroke-width="4">
+    <path d="M555 218q18-20 36 0 18-20 36 0"/>
+  </g>
+  <g class="bird-c" fill="none" stroke="#233f40" stroke-linecap="round" stroke-width="4">
+    <path d="M805 317q16-18 32 0 16-18 32 0"/>
+  </g>
+
+  <g opacity=".8" fill="#f1e7c7">
+    <path d="M1225 633q42-13 84 1t85 0" fill="none" stroke="#f1e7c7" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1300 688q35-12 70 0t70 0" fill="none" stroke="#f1e7c7" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g class="boat">
+    <path d="M748 649h386l-58 72H806z" fill="#5c3c2c" stroke="#e2bb70" stroke-width="7"/>
+    <path d="M781 650h322" fill="none" stroke="#e7c77d" stroke-width="8"/>
+    <path d="M817 666h239" fill="none" stroke="#a67749" stroke-width="5"/>
+    <path d="M865 640v-18m80 18v-18m80 18v-18" stroke="#d4b37b" stroke-width="6"/>
+    <path d="M853 620h207" stroke="#dbc494" stroke-width="5"/>
+  </g>
+
+  <g class="fisherman">
+    <path d="M967 622v-86m0 14-31 32m31-30 30 27m-30 57-29 34m29-34 34 34" fill="none" stroke="#263b37" stroke-linecap="round" stroke-width="13"/>
+    <circle cx="967" cy="516" r="17" fill="#b77b4c"/>
+    <path d="M948 514q18-24 39 1" fill="none" stroke="#3b3429" stroke-linecap="round" stroke-width="10"/>
+    <path d="M959 548q9-12 18 0v42h-19z" fill="#d5aa62"/>
+  </g>
+
+  <path d="M996 536Q1045 563 1078 598" class="fishing-line" fill="none" stroke="#f3e7c5" stroke-width="3"/>
+  <circle cx="1078" cy="598" r="5" fill="#fff3cf"/>
+  <g class="fish-leap">
+    <path d="M1080 581q28-28 57 0-29 29-57 0m0 0-20-15v30z" fill="#e1b969" stroke="#704e35" stroke-width="4"/>
+    <circle cx="1124" cy="578" r="3" fill="#263d3d"/>
+  </g>
+  <path d="M1056 616q16-20 31 0m-41 17q17-17 31 0" fill="none" stroke="#d5ebe0" stroke-linecap="round" stroke-width="4" opacity=".8"/>
+  <path d="M0 880q250-38 490 0t490 0 490 0 490 0v20H0z" fill="#103f50" opacity=".55"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mashood919.github.io/kerala-food-center/sitemap.xml

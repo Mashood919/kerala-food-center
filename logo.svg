@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Kerala Food Center</title>
+  <desc id="logo-description">An ocean scene with a coconut palm, birds, and a fisherman in a boat catching a fish.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#83bdc5"/>
+      <stop offset="1" stop-color="#e7c77d"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f9baa"/>
+      <stop offset="1" stop-color="#1b5867"/>
+    </linearGradient>
+    <clipPath id="badge-clip">
+      <circle cx="60" cy="60" r="52"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#badge-clip)">
+    <rect x="7" y="7" width="106" height="106" fill="url(#sky)"/>
+    <circle cx="87" cy="31" r="12" fill="#f3d48b"/>
+    <path d="M66 31q7-7 14 0m5 7q6-6 12 0m-53-4q5-5 10 0" fill="none" stroke="#f8f2d9" stroke-linecap="round" stroke-width="2"/>
+
+    <path d="M28 66Q30 49 37 26" fill="none" stroke="#704b34" stroke-linecap="round" stroke-width="5"/>
+    <path d="M37 27Q17 15 13 19q8 1 17 11Q12 25 10 29q12-1 27 1Q18 34 17 39q13-7 24-7Q25 39 25 43q12-8 19-14Q38 45 39 48q8-10 9-20Q52 39 55 42q1-12-5-18Q60 33 65 34q-5-9-17-12" fill="#376b4a" stroke="#28573d" stroke-linejoin="round" stroke-width="1.5"/>
+    <circle cx="39" cy="25" r="3" fill="#815b3a"/>
+
+    <path d="M7 64q18-6 35 0t35 0t35 0v52H7z" fill="url(#sea)"/>
+    <path d="M8 73q12-5 24 0t24 0t24 0t24 0m-92 10q12-5 24 0t24 0t24 0t24 0m-90 11q12-5 24 0t24 0t24 0t24 0" fill="none" stroke="#d7e8d8" stroke-linecap="round" stroke-width="1.6" opacity=".8"/>
+    <path d="M73 56q7-6 14 0m7 4q5-5 10 0" fill="none" stroke="#274d50" stroke-linecap="round" stroke-width="2"/>
+
+    <path d="M40 77h42l-7 10H47z" fill="#754c32" stroke="#f0d18a" stroke-width="1.6"/>
+    <path d="M44 76h35" stroke="#f0d18a" stroke-width="2"/>
+    <path d="M59 74v-15m0 1 7-5m-6 5-6-4" fill="none" stroke="#253b36" stroke-linecap="round" stroke-width="3"/>
+    <circle cx="59" cy="56" r="3.3" fill="#263a35"/>
+    <path d="M66 54 84 42l8 13" fill="none" stroke="#302e28" stroke-linecap="round" stroke-width="1.5"/>
+    <path d="M91 55q6-7 12 0-6 7-12 0m0 0-4-3v6z" fill="#e2bb68" stroke="#664d2e" stroke-width="1"/>
+    <circle cx="100" cy="54" r="1" fill="#302e28"/>
+  </g>
+  <circle cx="60" cy="60" r="54" fill="none" stroke="#e8c87e" stroke-width="3"/>
+  <circle cx="60" cy="60" r="49.5" fill="none" stroke="#f6ecd1" stroke-width="1"/>
+
+  <text x="130" y="56" fill="#f7e9c5" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="700" letter-spacing="1.2">KERALA</text>
+  <path d="M132 68h316" stroke="#d7a64b" stroke-width="1.5"/>
+  <text x="132" y="97" fill="#fffdf5" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" letter-spacing="4">FOOD CENTER</text>
+</svg>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c32">
+    <meta
+      name="description"
+      content="Choose menu items, review your Kerala Food Center bill, and send your order by WhatsApp."
+    >
+    <link rel="canonical" href="https://mashood919.github.io/kerala-food-center/order.html">
+    <title>Order &amp; Bill | Kerala Food Center</title>
+    <script src="theme.js"></script>
+    <script src="language.js"></script>
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+  </head>
+  <body>
+    <header class="order-hero">
+      <div class="order-backdrop" aria-hidden="true">
+        <img src="coastal-scene.svg" alt="">
+        <div class="order-shade"></div>
+      </div>
+      <nav class="navigation order-navigation" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Kerala Food Center home">
+          <img src="logo.svg" alt="Kerala Food Center">
+        </a>
+        <div class="nav-actions">
+          <a class="nav-link nav-back" href="index.html#menu">Back to menu</a>
+          <a class="nav-link nav-payment" href="payment.html" data-i18n="upiPayment">UPI payment</a>
+        </div>
+      </nav>
+      <div class="order-title">
+        <div class="language-control">
+          <label for="site-language" data-i18n="chooseLanguage">Choose language</label>
+          <select id="site-language" data-language-picker></select>
+        </div>
+        <p class="eyebrow">Choose your favorites</p>
+        <h1 data-i18n="orderTitle">Build your order</h1>
+        <p data-i18n="orderIntro">Add items to the bill, review the total, then send it on WhatsApp.</p>
+      </div>
+    </header>
+
+    <main class="order-layout">
+      <section class="catalog-panel" aria-labelledby="catalog-title">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">Kerala Food Center</p>
+          <h2 id="catalog-title" data-i18n="menuItems">Menu items</h2>
+          </div>
+        <span class="currency-note" data-i18n="allPrices">All prices in ₹</span>
+        </div>
+        <p class="sunday-order-notice" id="sunday-order-notice" data-i18n="sundayAvailability" role="note" hidden>
+        On Sundays, Fish Meals (₹180), Egg Curry, and Dal Fry are unavailable. Sunday Biriyani specials are available only on Sundays and appear first in the order bill.
+        </p>
+        <div class="order-category-grid" id="order-menu"></div>
+      </section>
+
+      <aside class="bill-panel" aria-labelledby="bill-title">
+        <div class="bill-paper">
+          <div class="bill-header">
+            <p class="bill-kicker">ORDER BILL</p>
+            <h2 id="bill-title">Kerala Food Center</h2>
+            <p class="bill-date" id="bill-date"></p>
+            <div class="bill-rule"></div>
+          </div>
+
+          <div class="bill-column-head"><span>Item</span><span>Amount</span></div>
+          <div class="bill-lines" id="bill-lines" aria-live="polite">
+            <p class="empty-bill" data-i18n="emptyBill">Your bill is empty. Add items from the menu.</p>
+          </div>
+          <div class="bill-rule"></div>
+          <div class="bill-total">
+            <span data-i18n="subtotal">Subtotal for priced items</span>
+            <strong id="bill-total">₹0</strong>
+          </div>
+          <p class="seasonal-note" id="seasonal-note" hidden>
+            Fish Fry is seasonal; its price is not included until confirmed by the restaurant.
+          </p>
+          <p class="estimate-note">Final amount and availability are confirmed by the restaurant.</p>
+
+          <a
+            class="send-order-button"
+            id="send-order"
+            aria-disabled="true"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="sendWhatsApp"
+          >OK — Send order to WhatsApp</a>
+          <p class="whatsapp-hint" data-i18n="whatsappHint">WhatsApp opens with your order ready. Tap Send in WhatsApp to place it.</p>
+          <div class="order-confirm">
+            <h3 data-i18n="confirmOrder">Confirm your order</h3>
+            <p data-i18n="callInstruction">After sending your choices, call +91 9328202717 to confirm. For large orders, please call this number directly.</p>
+            <a class="call-button booking-link" aria-disabled="true" data-open-label="Call to confirm · +91 9328202717">
+              <span aria-hidden="true">☎</span><span data-booking-label>Shop opens soon</span>
+            </a>
+            <p class="booking-status" data-opening-status role="status" aria-live="polite">Checking today's hours in India…</p>
+            <p class="opening-hours" data-i18n="openingHours">Daily · 12:30–3:00 PM &amp; 7:30–10:00 PM IST</p>
+          </div>
+          <p class="bill-footer">Thank you for choosing Kerala Food Center</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer order-footer">
+      <div>
+        <a class="footer-brand" href="index.html" aria-label="Kerala Food Center home">
+          <img src="logo.svg" alt="Kerala Food Center">
+        </a>
+        <p><a class="footer-payment-link" href="payment.html">View separate UPI payment details</a></p>
+      </div>
+      <address class="footer-contact">
+        <p><strong>Owner:</strong> Akbar Ali</p>
+        <p><strong>Calling mobile:</strong> +91 9328202717</p>
+        <p><strong>Address:</strong> Kerala Food Center, B/H Shantiniketan School, Sonal Cinema, Vejalpur, Ahmedabad, Gujarat 380051</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kerala+Food+Center%2C+B%2FH+Shantiniketan+School%2C+Sonal+Cinema%2C+Vejalpur%2C+Ahmedabad%2C+Gujarat+380051" target="_blank" rel="noopener noreferrer">View location on Google Maps</a></p>
+      </address>
+    </footer>
+    <script src="booking-hours.js"></script>
+    <script src="order.js"></script>
+  </body>
+</html>
